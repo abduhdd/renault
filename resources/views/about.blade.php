@@ -84,7 +84,7 @@
                     </div>
                     <div class="col-md-3 mb-4">
                         <div class="card text-center">
-                            <img src="https://images.pexels.com/photos/8961251/pexels-photo-8961251.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750" class="card-img-top" alt="Chef mécanicien">
+                            <img src="https://img.freepik.com/free-photo/portrait-smiling-charming-young-man-grey-t-shirt-standing-against-plain-background_23-2148213406.jpg?semt=ais_hybrid&w=740" class="card-img-top" alt="Chef mécanicien">
                             <div class="card-body">
                                 <h5 class="card-title">Pierre Leroy</h5>
                                 <p class="card-text">Chef mécanicien</p>

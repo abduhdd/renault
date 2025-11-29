@@ -4,6 +4,9 @@ namespace App\Http\Controllers;
 
 use App\Models\Contact;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Http;
+
+
 
 class ContactController extends Controller
 {
@@ -20,6 +23,10 @@ class ContactController extends Controller
             'email' => 'required|email',
             'message' => 'required',
         ]);
+
+       $webhookUrl = env('MAKE_WEBHOOK_URL');
+          Http::post($webhookUrl, $validated);
+       
 
         // Créer un nouveau contact dans la base de données
         Contact::create($validated);
